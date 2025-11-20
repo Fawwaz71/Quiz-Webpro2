@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff; /* white background */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container, .card {
+    background-color: #fff; /* white card */
+    padding: 25px 30px;
+    margin: 40px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* subtle shadow */
+    width: 400px;
+    text-align: center;
+    border: 1px solid #000; /* black border */
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #000;
+}
+
+input[type=text], input[type=password], textarea {
+    width: 100%;
+    padding: 10px 8px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #000; /* black border */
+    background-color: #fff;
+    color: #000;
+}
+
+button, .button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: 1px solid #000; /* black border */
+    margin: 5px 2px;
+    cursor: pointer;
+    background-color: #000; /* black button */
+    color: #fff; /* white text */
+    text-decoration: none;
+    display: inline-block;
+}
+
+.button.danger {
+    background-color: #000; /* black */
+    color: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: #000; /* black links */
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    border: 1px solid #000; /* black borders */
+    padding: 8px;
+    text-align: center;
+    color: #000;
+}
+
+table th {
+    background-color: #000; /* black header */
+    color: #fff; /* white text */
+}
+
+.action-btn {
+    padding: 5px 10px;
+    border-radius: 4px;
+    background-color: #000; /* black button */
+    color: #fff; /* white text */
+    text-decoration: none;
+    margin: 0 2px;
+}
+
+.action-btn.delete {
+    background-color: #000; /* black */
+    color: #fff;
+}
+
+.top-buttons {
+    margin-bottom: 10px;
+}
